@@ -1,0 +1,49 @@
+modelName = 'conveyor_belt_inspection';
+
+if bdIsLoaded(modelName)
+    close_system(modelName, 0);
+end
+
+new_system(modelName);
+open_system(modelName);
+
+add_block('simulink/Sources/Constant', ...
+    [modelName '/RGB Frame'], ...
+    'Value', '0', ...
+    'Position', [30 80 120 110]);
+
+add_block('simulink/Ports & Subsystems/Subsystem', ...
+    [modelName '/Source Adapter'], ...
+    'Position', [170 70 300 120]);
+
+add_block('simulink/Ports & Subsystems/Subsystem', ...
+    [modelName '/Quality Gate'], ...
+    'Position', [350 70 480 120]);
+
+add_block('simulink/Ports & Subsystems/Subsystem', ...
+    [modelName '/Preprocessing'], ...
+    'Position', [530 70 660 120]);
+
+add_block('simulink/Ports & Subsystems/Subsystem', ...
+    [modelName '/Phase 6 Conventional Detector'], ...
+    'Position', [710 70 880 120]);
+
+add_block('simulink/Ports & Subsystems/Subsystem', ...
+    [modelName '/Risk Approval Evidence'], ...
+    'Position', [930 70 1090 120]);
+
+add_block('simulink/Ports & Subsystems/Subsystem', ...
+    [modelName '/Advisory Output'], ...
+    'Position', [1140 70 1280 120]);
+
+add_line(modelName, 'RGB Frame/1', 'Source Adapter/1');
+add_line(modelName, 'Source Adapter/1', 'Quality Gate/1');
+add_line(modelName, 'Quality Gate/1', 'Preprocessing/1');
+add_line(modelName, 'Preprocessing/1', 'Phase 6 Conventional Detector/1');
+add_line(modelName, 'Phase 6 Conventional Detector/1', 'Risk Approval Evidence/1');
+add_line(modelName, 'Risk Approval Evidence/1', 'Advisory Output/1');
+
+save_system(modelName, 'conveyor_belt_inspection.slx');
+
+fprintf('\nModel created successfully!\n');
+fprintf('File: conveyor_belt_inspection.slx\n\n');

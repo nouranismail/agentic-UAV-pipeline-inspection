@@ -2,7 +2,7 @@
 
 ## Status
 
-**GATE 1 SCOPE APPROVED — REQUIREMENTS DRAFT PREPARED — GATE 2 PENDING.**
+**GATE 2 APPROVED — IMPLEMENTATION AUTHORIZED WITHIN PROJECT-LOCAL ALLOWLIST.**
 
 ## Purpose
 
@@ -19,7 +19,7 @@ without modifying the shared workflow or reusable intelligent-inspection core.
 | Decision | Planning-only ECR and requirements preparation authorized |
 | Project | Conveyor Belt Surface Inspection Reuse Demonstration |
 | Shared workflow | `skills/simulink-engineering-workflow/SKILL.md`, unchanged |
-| Current gate | Gate 2 — requirements approval pending |
+| Current gate | Gate 3 — implementation and developer verification pending |
 
 ## Proposed objective
 
@@ -55,12 +55,14 @@ conveyor-defect detection, maintenance prognosis, or autonomous control.
 - No actuator, conveyor control, mission, flight, approval-command,
   ReturnToHome, SafeLanding, or safety-command endpoint.
 
-## Authorized paths for this planning task
+## Authorized implementation allowlist
 
-1. `examples/conveyor-belt-inspection-demo/change_requests/CR-CONVEYOR-001_reuse_demonstration.md`
-2. `examples/conveyor-belt-inspection-demo/requirements/conveyor_belt_inspection_requirements.md`
+1. `examples/conveyor-belt-inspection-demo/**`
+2. `tests/intelligent-inspection/test_conveyor_belt_reuse.m`
+3. `extensions/intelligent-inspection/evidence/conveyor_belt_reuse_results.md`
+4. `extensions/intelligent-inspection/evidence/conveyor_belt_reuse_hashes.txt`
 
-Any additional path requires a separate recorded authorization.
+No reusable-core, shared-skill, UAV, MissionSupervisor, or Temperature Control artifact may be functionally modified under this ECR.
 
 ## Proposed component dispositions
 
@@ -73,9 +75,6 @@ Any additional path requires a separate recorded authorization.
 | Phase 9B prediction | May be used only as explicitly labeled synthetic/demonstration context after separate approval |
 | Risk, approval, evidence components | Advisory and controlled-status boundaries only |
 
-## Gate 2 decision required
+## Gate 2 decision
 
-Before any implementation plan or artifact creation, the Project Owner must
-approve the draft requirements, source-data choice and licensing/provenance
-approach, project metadata, controlled-status behavior, test intent, acceptance
-criteria, roles, and exact future implementation allowlist.
+The Project Owner approved the draft requirements, deterministic synthetic-frame source policy, licensing/provenance approach, project metadata, controlled-status behavior, test intent, acceptance criteria, roles, and implementation allowlist on 2026-09-30. Implementation may proceed only within that allowlist. MATLAB execution and final acceptance remain pending.

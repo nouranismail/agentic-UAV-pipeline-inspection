@@ -2,7 +2,7 @@
 
 ## Status
 
-**DRAFT — GATE 2 PROJECT OWNER APPROVAL REQUIRED.**
+**APPROVED — GATE 2 PROJECT OWNER APPROVAL RECORDED 2026-09-30.**
 
 ## Scope and terminology
 
@@ -111,3 +111,15 @@ test identifiers, measurable pass/fail criteria, hash procedure, and evidence
 retention controls. No result may be described as real conveyor-defect
 performance or production readiness unless separately supported by approved
 data, evaluation, and acceptance evidence.
+
+
+## Gate 2 Approval Record
+
+| Field | Entry |
+|---|---|
+| Decision | **APPROVED** |
+| Approver | Nouran Ismail — Project Owner |
+| Approval date | 2026-09-30 |
+| Source policy | Deterministic synthetic RGB frames generated inside the test file; no external dataset, download, or training |
+| Implementation boundary | Project-local Conveyor artifacts only; reusable core and shared skills frozen/read-only |
+| Verification boundary | MATLAB execution required before developer PASS; independent V&V remains separate and pending |

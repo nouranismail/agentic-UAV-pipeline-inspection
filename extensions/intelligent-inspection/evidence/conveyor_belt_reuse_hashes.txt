@@ -1,0 +1,6 @@
+Baseline recorded before Conveyor implementation on 2026-09-30.
+Reusable core aggregate SHA-256: db7e642f14bd04411802bdaf315ed1f9f8fbcbff199ddb0509202b9e1f74dd7a
+Shared intelligent-inspection skill SHA-256: c8a9ddeb3960417089ecba5123b036d14666b63e494d08db0ea3da56d5b23fbb
+Shared Simulink engineering workflow SHA-256: fc3511ca07e29f1fd8cc025910803a59a9035dc7adebfc92d5ecb07106a6cf43
+MATLAB execution result: PENDING
+Post-implementation hash: PENDING MATLAB/repository verification
